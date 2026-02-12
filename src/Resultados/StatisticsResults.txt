@@ -1,0 +1,10 @@
+Resultados de compute Statistics
+========================================
+Cantidad: 49
+Media: 59.48979591836735
+Mediana: 45.0
+Moda: 45.0
+Desviacion Estandar: 51.20392301973954
+Varianza: 2621.8417326114127
+
+Tiempo de ejecucion: 0.000214 segundos

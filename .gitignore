@@ -33,12 +33,6 @@ env/
 *~
 .DS_Store
 
-# archivos de resultados generados por los programas
-src/Resultados/*.txt
-StatisticsResults.txt
-ConvertionResults.txt
-WordCountResults.txt
-
 # archivos de Jupyter Notebook
 .ipynb_checkpoints/
 *.ipynb
